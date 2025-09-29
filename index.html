@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>Frontend Mentor | Bento grid</title>
+
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+    <style>
+      body {
+        background-color: hsl(0, 0%, 100%);
+        padding: 5rem;
+      }
+      #main {
+        font-family: "DM Sans", sans-serif;
+        color: hsl(0, 0%, 7%);
+
+        font-weight: 400;
+        width: 100%;
+        height: 125vh;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: repeat(6, 1fr);
+        gap: 1rem;
+        align-content: space-between;
+        margin-bottom: 2.5rem;
+      }
+      #main > div {
+        border-radius: 0.5rem;
+      }
+      #one {
+        background-color: hsl(0, 0%, 100%);
+        grid-row: span 3;
+        padding: 0 2rem;
+      }
+      #one > h2 {
+        font-size: 2rem;
+        font-weight: 500;
+      }
+      #one em {
+        color: hsl(256, 67%, 59%);
+      }
+      #one > img {
+        width: 10rem;
+      }
+      #two {
+        background-color: hsl(256, 67%, 59%);
+        grid-row: span 2;
+        grid-column: span 2;
+        text-align: center;
+        align-content: center;
+        color: hsl(0, 0%, 100%);
+        padding: 0 2rem;
+      }
+      #two > h1 {
+        font-size: 2.5rem;
+        font-weight: 500;
+      }
+      #two span {
+        color: hsl(39, 100%, 71%);
+      }
+      #two > img {
+        width: 10rem;
+      }
+
+      #three {
+        background-color: hsl(254, 88%, 90%);
+        grid-row: span 4;
+      }
+      #three > h2 {
+        font-weight: 500;
+        margin: 1.5rem;
+      }
+
+      #third-img-box {
+        width: 100%;
+        height: 15rem;
+        text-align: end;
+      }
+      #three img {
+        width: 11rem;
+        height: 15rem;
+      }
+      #three > p {
+        margin: 1rem 1rem 2rem 2rem;
+      }
+      #four {
+        background-color: hsl(0, 0%, 100%);
+        grid-row: span 4;
+        padding: 0rem 1rem 2rem 2rem;
+      }
+      #four img {
+        width: 13rem;
+        margin-top: 1.5rem;
+      }
+      #four > h2 {
+        font-size: 2.1rem;
+        font-weight: 500;
+        line-height: 2rem;
+      }
+      #four span {
+        font-size: 3rem;
+        display: block;
+      }
+      #five {
+        background-color: hsl(39, 100%, 71%);
+        grid-row: span 2;
+        padding-left: 1.25rem;
+      }
+      #five > h2 {
+        font-size: 2rem;
+        font-weight: 500;
+        line-height: 2rem;
+      }
+      #five > img {
+        width: 10rem;
+        height: 3.9rem;
+      }
+      #six {
+        background-color: hsl(39, 100%, 71%);
+        grid-row: span 3;
+        padding: 1rem;
+        padding-top: 0;
+      }
+      #six > h2 {
+        font-size: 2.5rem;
+        font-weight: 500;
+        line-height: 2.5rem;
+      }
+      #six img {
+        width: 10rem;
+      }
+      #six > div {
+        width: 100%;
+        height: 10rem;
+        text-align: center;
+      }
+      #seven {
+        background-color: hsl(256, 67%, 59%);
+        grid-row: span 2;
+        grid-column: span 2;
+        display: flex;
+        align-items: center;
+        padding-left: 1.5rem;
+      }
+      #seven > h2 {
+        color: hsl(0, 0%, 100%);
+        font-size: 2rem;
+        font-weight: 500;
+      }
+      #seven > img {
+        width: 12rem;
+      }
+
+      .attribution {
+        font-size: 11px;
+        text-align: center;
+      }
+      .attribution a {
+        color: hsl(228, 45%, 44%);
+      }
+    </style>
+  </head>
+  <body>
+    <div id="main">
+      <div id="one">
+        <h2>Create and schedule content <em>quicker.</em></h2>
+        <img
+          src="./assets/./images/illustration-create-post.webp"
+          alt="button"
+        />
+      </div>
+      <div id="two">
+        <h1>Social Media <span>10x</span> <em>Faster</em> with AI</h1>
+        <img
+          src="./assets/./images/./illustration-five-stars.webp"
+          alt="5-stars"
+        />
+        <p>Over 4,000 5-star reviews</p>
+      </div>
+      <div id="three">
+        <h2>Schedule to social media.</h2>
+        <div id="third-img-box">
+          <img
+            src="./assets/./images/./illustration-schedule-posts.webp"
+            alt="graph"
+          />
+        </div>
+        <p>
+          Optimize post timings to publish content at the perfect time for your
+          audience.
+        </p>
+      </div>
+      <div id="four">
+        <img
+          src="./assets/./images/./illustration-multiple-platforms.webp"
+          alt="socials"
+        />
+        <h2>Manage multiple accounts and platforms.</h2>
+        <p><span>>56%</span> faster audience growth</p>
+        <img
+          src="./assets/./images/./illustration-audience-growth.webp"
+          alt="audience"
+        />
+      </div>
+      <div id="five">
+        <h2>Maintain a consistent posting schedule.</h2>
+        <img
+          src="./assets/./images/illustration-consistent-schedule.webp"
+          alt="calender"
+        />
+      </div>
+      <div id="six">
+        <h2>Write your content using AI.</h2>
+        <div>
+          <img
+            src="./assets/./images/./illustration-ai-content.webp"
+            alt="content"
+          />
+        </div>
+      </div>
+      <div id="seven">
+        <img
+          src="./assets/./images/./illustration-grow-followers.webp"
+          alt="grow-followers"
+        />
+        <h2>Grow followers with non-stop content.</h2>
+      </div>
+    </div>
+    <div class="attribution">
+      Challenge by
+      <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+      Coded by <a href="#">JigSaeb5655</a>.
+    </div>
+  </body>
+</html>
